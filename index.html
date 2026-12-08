@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Roopasri Akka 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="birthdaySong" loop>
+    <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- PAGE 1: SECRET CODE -->
+    <section class="page active" id="page1">
+        <div class="card">
+            <div class="emoji">🔐💜</div>
+            <h1>A Little Surprise!</h1>
+            <p>Only someone special can open this surprise.</p>
+            <input type="password" id="secretCode" placeholder="Enter Secret Code">
+            <button onclick="unlock()">Unlock My Surprise 💌</button>
+            <p id="error"></p>
+        </div>
+    </section>
+
+    <!-- PAGE 2: WELCOME -->
+    <section class="page" id="page2">
+        <div class="card">
+            <div class="emoji">🎂🎀</div>
+            <h1>Happiest Birthday Roopasri Akka!</h1>
+            <p class="subtitle">
+                Finallyyy, your special day is here! 🥹❤️
+            </p>
+            <p>A little website made with lots and lots of love, just for you! 💜</p>
+            <button onclick="nextPage(3)">Let's Begin 💕 →</button>
+        </div>
+    </section>
+
+    <!-- PAGE 3: SIX YEARS BOND -->
+    <section class="page" id="page3">
+        <div class="card">
+            <div class="emoji">🫂💗</div>
+            <h1>6 Years of Our Bond!</h1>
+            <h2>Six beautiful years... 🥹</h2>
+            <p>
+                Who knew that a small introduction would turn into
+                such a beautiful bond?
+
+                <br><br>
+
+                From the day we met until today, we have shared
+                so many memories, laughs and little moments.
+
+                <br><br>
+
+                Six years of knowing you, and I am genuinely
+                grateful that you are a part of my life.
+
+                <br><br>
+
+                And I hope this bond stays beautiful forever! 💜
+            </p>
+            <button onclick="nextPage(4)">Next Memory 🦋 →</button>
+        </div>
+    </section>
+
+    <!-- PAGE 4: SCHOOL DAYS -->
+    <section class="page" id="page4">
+        <div class="card">
+            <div class="emoji">🏫😂</div>
+            <h1>Our School Days!</h1>
+            <h2>Remember our 9th class days? 🤭</h2>
+            <p>
+                Mana parichayam school days lo start ayyindhi.
+
+                <br><br>
+
+                Especially 9th class lo nannu eppudu comedy
+                chesthu, tease chesthu undedhanivi! 😂
+
+                <br><br>
+
+                Appudu nee teasing ki em anukune dhanno,
+                ippudu avi gurthochinappudu navvu vasthundhi.
+
+                <br><br>
+
+                Those silly moments are still special memories
+                for me. ❤️
+
+                <br><br>
+
+                Inka enno memories create cheskovali Akka! 🫂
+            </p>
+            <button onclick="nextPage(5)">See Our Photos 📸 →</button>
+        </div>
+    </section>
+
+    <!-- PAGE 5: PHOTO GALLERY -->
+    <section class="page" id="page5">
+        <div class="card wide">
+            <div class="emoji">📸🌸</div>
+            <h1>Our Little Memories</h1>
+            <p>Every picture has a beautiful memory! 💕</p>
+
+            <div class="gallery">
+                <img src="photo1.jpg" alt="Memory 1">
+                <img src="photo2.jpg" alt="Memory 2">
+                <img src="photo3.jpg" alt="Memory 3">
+                <img src="photo4.jpg" alt="Memory 4">
+                <img src="photo5.jpg" alt="Memory 5">
+                <img src="photo6.jpg" alt="Memory 6">
+                <img src="photo7.jpg" alt="Memory 7">
+                <img src="photo8.jpg" alt="Memory 8">
+                <img src="photo9.jpg" alt="Memory 9">
+                <img src="photo10.jpg" alt="Memory 10">
+            </div>
+
+            <button onclick="nextPage(6)">One More Thing For You 💌 →</button>
+        </div>
+    </section>
+
+    <!-- PAGE 6: BIRTHDAY LETTER -->
+    <section class="page" id="page6">
+        <div class="card wide">
+            <div class="emoji">💌🥹</div>
+            <h1>A Letter For You, Akka!</h1>
+
+            <div class="letter">
+                ~😘🫂
+
+                <h2>Happiest Birthday to my dearest Akkaaaa! 🥹❤️🎂</h2>
+
+                Finallyyy, your special day is here! First of all, I just want to tell you how grateful I am to have you in my life. Sometimes words aren't enough to explain how much a person means to us, and I feel the same when it comes to you. ❤️💕
+
+                You are not just an akka to me; you are someone I genuinely feel lucky to know. Your love, care, kindness and the little things you do mean more than you probably realise. I may not express it every time, but I truly appreciate you and every little moment we've shared. Even the smallest conversations and silly memories with you are special to me. 🫂💗
+
+                Thank you for being such a lovely person and for bringing so much happiness with your presence. I hope life gives you back all the love, kindness and happiness that you give to others. You deserve a lifetime full of beautiful moments, genuine people, endless smiles and dreams coming true. I wish I could see you achieve everything you've ever wished for because you truly deserve the best of everything. 🥹✨
+
+                And please, never lose that beautiful smile and your crazy little personality. Keep being the same adorable, funny and dramatic akka who makes everything a little more special! 😂🤭❤️
+
+                I don't know what the future holds, but I genuinely hope our bond remains this beautiful forever. I want us to create many more memories, share countless laughs, have silly conversations and celebrate many more birthdays together. No matter how much time passes, you'll always be someone I'll be thankful to have in my life.
+
+                Once again, Happiest Birthday, Akka! Thank you for being YOU. I hope this new chapter brings you all the happiness your heart can hold. You deserve nothing less than the absolute best.
+
+                <h2>✨🫠😚 LOTS AND LOTS OF LOVE TO YOU, AKKAAA! 🥹🫂❤️🎀</h2>
+            </div>
+
+            <button onclick="nextPage(7)">Your Biggest Surprise Awaits! 🎁 →</button>
+        </div>
+    </section>
+
+    <!-- PAGE 7: FINAL BALLOON SURPRISE -->
+    <section class="page" id="page7">
+        <div class="card">
+            <div class="emoji">🎈🎈🎈</div>
+            <h1>One Last Surprise, Roopasri!</h1>
+            <p>Tap the balloons and pop them one by one! 🥹</p>
+
+            <div class="balloons">
+                <button class="balloon" onclick="popBalloon(this)">🎈</button>
+                <button class="balloon" onclick="popBalloon(this)">🎈</button>
+                <button class="balloon" onclick="popBalloon(this)">🎈</button>
+                
+            </div>
+
+            <div id="finalSurprise">
+                <h1>🎉 SURPRISE!!! 🎉</h1>
+
+                <img src="final-surprise.jpg" alt="Special Birthday Memory" class="final-photo">
+
+                <h2>To My Dearest Roopasri Akka! 💜</h2>
+
+                <p>
+                    Six years of memories, laughter and love!
+                    And this is just the beginning.
+
+                    <br><br>
+
+                    You will always be a very special person
+                    in my life. Keep smiling and stay happy forever!
+
+                    <br><br>
+
+                    Happiest Birthday once again, Akkaaaa! 🥹❤️
+                </p>
+
+                <h2>Love You So Much! 😘🫂</h2>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
